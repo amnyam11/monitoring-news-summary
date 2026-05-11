@@ -1,0 +1,7 @@
+__pycache__/
+.env
+.venv_news_monitoring/
+
+src/try_connection.ipynb
+
+data_test/
